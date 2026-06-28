@@ -1,21 +1,42 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# CivicLens AI 🏛️🔍
 
-# Run and deploy your AI Studio app
+**CivicLens AI** is an autonomous civic triage engine that transforms unstructured citizen reports into structured, actionable municipal work orders using Generative AI. Designed for modern smart cities and active communities, CivicLens AI bridges the gap between resident complaints and municipal response systems.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/2f9d8617-14be-4376-b87d-7bd3337bda6a
+## 🌟 Key Features
 
-## Run Locally
+- **Multi-Modal Reporting**: Supports photo uploads, voice dictation, and text descriptions to capture civic issues under any circumstance.
+- **AI-Powered Triage**: Uses advanced large language models to instantly categorize reports (e.g., potholes, streetlight outages, graffiti, or sanitation issues), assess urgency/severity, extract key location clues, and draft proposed municipal actions.
+- **Interactive Voice Input**: Integrated voice input system with live dictation waveform animations, dynamic text feedback, and simulation modes for testing in any environment.
+- **Offline-First Resilience**: Full local persistence using a robust Room Database, ensuring citizen reports and work orders are saved and viewable even with intermittent network connectivity.
+- **Modern Dashboard**: Visually rich Material 3 dashboard showing report lists, issue metrics, dynamic status filters, and interactive work-order details.
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+---
 
+## 🛠️ Tech Stack
 
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
+- **Platform**: Android
+- **Language**: Kotlin
+- **UI Framework**: Jetpack Compose (Material Design 3)
+- **Architecture**: MVVM (Model-View-ViewModel) with clean state boundaries
+- **Database**: Room (Local SQLite ORM)
+- **Concurrency**: Kotlin Coroutines & Flow (Reactive state management)
+- **AI Integration**: Gemini API / Vertex AI for multi-modal image & text comprehension
+- **Navigation**: Jetpack Navigation Compose with type-safe routing
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Android Studio Koala / Ladybug or newer
+- Android SDK 34+
+- An API Key (set up via environmental variables)
+
+### Configuration
+
+Create a `.env` file in the root directory (using `.env.example` as a template) and add your API Key:
+
+```env
